@@ -1,28 +1,113 @@
-Apache License
-Version 2.0, January 2004
-http://www.apache.org/licenses/
+AXIS-SCALPEL DEMO REPOSITORY LICENSE
+Copyright (c) 2026 Last Man Up Inc.
+All Rights Reserved.
 
-Copyright 2026 Last Man Up Inc.
+================================================================================
+VIEWING AND EVALUATION LICENSE
+================================================================================
 
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
+This repository contains documentation, examples, and schemas for the 
+AXIS-Scalpel medical device training platform. These materials are provided 
+for EVALUATION AND REFERENCE PURPOSES ONLY.
 
-    http://www.apache.org/licenses/LICENSE-2.0
+PERMITTED USE:
+1. Viewing and reading the documentation and examples
+2. Evaluating AXIS-Scalpel capabilities for potential licensing
+3. Understanding API formats and integration requirements
+4. Contacting Last Man Up Inc. for commercial licensing
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
+PROHIBITED ACTIVITIES:
+1. ❌ Forking this repository for any purpose
+2. ❌ Creating derivative works or competing products
+3. ❌ Using schemas or examples in production systems without license
+4. ❌ Redistributing, sublicensing, or selling any content
+5. ❌ Reverse engineering or implementing similar systems
+6. ❌ Using "AXIS-Scalpel" trademark without authorization
+7. ❌ Removing or modifying this license or copyright notices
 
----
+================================================================================
+INTELLECTUAL PROPERTY PROTECTION
+================================================================================
 
-NOTICE: This license applies ONLY to the documentation, examples, and
-schemas in this demo repository. 
+TRADE SECRETS:
+The AXIS-Scalpel implementation includes proprietary trade secrets, algorithms,
+and methodologies that are NOT disclosed in this demo repository. Any attempt
+to derive, reconstruct, or implement these trade secrets is strictly prohibited.
 
-The AXIS-Scalpel implementation, core algorithms, validation framework,
-and test suites are proprietary software available under separate
-commercial license.
+TRADEMARKS:
+"AXIS-Scalpel" and associated branding are trademarks of Last Man Up Inc.
+Unauthorized use of these marks is trademark infringement.
 
-For commercial licensing: jonathan@jonathanarvay.com
+PATENTS:
+Certain aspects of AXIS-Scalpel may be covered by pending or issued patents.
+This demo license grants NO patent rights whatsoever.
+
+================================================================================
+COMMERCIAL LICENSING
+================================================================================
+
+The full AXIS-Scalpel implementation with proprietary algorithms, validation
+framework, and test suites is available under commercial license.
+
+Private Repository: https://github.com/lastmanupinc-hub/AXIS-Scalpel
+
+License Types Available:
+- Single Deployment License
+- Enterprise Multi-Site License
+- OEM Integration License
+- Custom Regulatory Collaboration Agreements
+
+Contact: jonathan@jonathanarvay.com
+
+================================================================================
+NO WARRANTY
+================================================================================
+
+THE MATERIALS IN THIS REPOSITORY ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL LAST MAN UP INC. OR ITS AFFILIATES BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR
+OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE MATERIALS OR THE
+USE OR OTHER DEALINGS IN THE MATERIALS.
+
+================================================================================
+MEDICAL DEVICE NOTICE
+================================================================================
+
+AXIS-Scalpel is designed for medical device applications and is subject to
+regulatory requirements including FDA, CE Mark, and other jurisdictions.
+
+Organizations using AXIS-Scalpel must:
+- Obtain appropriate commercial licenses
+- Conduct their own safety validation
+- Obtain regulatory clearances for their jurisdiction
+- Comply with medical device quality management systems (ISO 13485)
+
+Unauthorized use in medical applications may violate regulatory laws.
+
+================================================================================
+ENFORCEMENT
+================================================================================
+
+Violations of this license may result in:
+- Immediate termination of viewing rights
+- Legal action for copyright infringement
+- Legal action for trademark infringement
+- Legal action for trade secret misappropriation
+- Claims for damages and injunctive relief
+
+================================================================================
+ACCEPTANCE
+================================================================================
+
+By accessing, viewing, or using this repository, you acknowledge that you have
+read this license, understand it, and agree to be bound by its terms.
+
+If you do not agree to these terms, you must immediately cease accessing this
+repository and delete any copies you may have made.
+
+================================================================================
+
+For licensing inquiries: jonathan@jonathanarvay.com
