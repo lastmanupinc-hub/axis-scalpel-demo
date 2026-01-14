@@ -1,0 +1,93 @@
+{
+  "evidence_bundle_version": "1.0.0",
+  "session_metadata": {
+    "session_id": "sess_20260114_120000_abc123",
+    "scenario_ref": {
+      "scenario_id": "surgical_suturing_basic_001",
+      "version": "1.0.0",
+      "content_hash": "sha256:a1b2c3d4..."
+    },
+    "operator": {
+      "operator_id": "user_12345",
+      "role": "trainee",
+      "certification_level": "beginner"
+    },
+    "started_at": "2026-01-14T12:00:00Z",
+    "completed_at": "2026-01-14T12:05:23Z",
+    "runtime_version": "axis-scalpel-v1.0.0"
+  },
+  "execution_summary": {
+    "total_frames": 19380,
+    "simulation_time_seconds": 323.0,
+    "wall_clock_seconds": 323.5,
+    "determinism_hash": "sha256:e5f6g7h8...",
+    "replay_verified": true
+  },
+  "event_ledger": {
+    "format": "ndjson",
+    "event_count": 1247,
+    "file_ref": "ledger.ndjson",
+    "checksum": "sha256:i9j0k1l2..."
+  },
+  "refusal_log": {
+    "format": "ndjson",
+    "refusal_count": 2,
+    "file_ref": "refusals.ndjson",
+    "checksum": "sha256:m3n4o5p6...",
+    "summary": [
+      {
+        "refusal_code": "R12",
+        "description": "Silent approximation detected in physics calculation",
+        "timestamp": "2026-01-14T12:02:15Z",
+        "frame": 8100
+      },
+      {
+        "refusal_code": "R7",
+        "description": "Attempted optimization without audit trail",
+        "timestamp": "2026-01-14T12:04:50Z",
+        "frame": 17400
+      }
+    ]
+  },
+  "objective_results": [
+    {
+      "objective_id": "complete_three_sutures",
+      "status": "achieved",
+      "actual_sutures": 3,
+      "completion_time_seconds": 285
+    },
+    {
+      "objective_id": "suture_spacing_accuracy",
+      "status": "achieved",
+      "mean_spacing_mm": 10.2,
+      "std_dev_mm": 1.1
+    },
+    {
+      "objective_id": "no_safety_violations",
+      "status": "failed",
+      "refusal_count": 2,
+      "force_violations": 0
+    }
+  ],
+  "provenance_chain": [
+    {
+      "artifact_id": "scenario:surgical_suturing_basic_001:1.0.0",
+      "artifact_type": "scenario",
+      "content_hash": "sha256:a1b2c3d4...",
+      "created_by": "axis-authoring-tool-v2.1.0"
+    },
+    {
+      "artifact_id": "execution:sess_20260114_120000_abc123",
+      "artifact_type": "execution_session",
+      "content_hash": "sha256:e5f6g7h8...",
+      "depends_on": ["scenario:surgical_suturing_basic_001:1.0.0"],
+      "created_by": "axis-scalpel-v1.0.0"
+    }
+  ],
+  "cryptographic_signature": {
+    "algorithm": "ed25519",
+    "public_key_fingerprint": "sha256:q7r8s9t0...",
+    "signature": "base64:u1v2w3x4...",
+    "signed_at": "2026-01-14T12:05:24Z"
+  }
+}
